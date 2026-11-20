@@ -1,5 +1,6 @@
 class Level
 {
+    //This class and all functions and references related to it are what I did for my exceeding requirements
     private string _status;
     public Level(int points)
     {
