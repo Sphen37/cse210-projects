@@ -22,6 +22,6 @@ class Customer
     }
     public string GetCustomer()
     {
-        return ($"{_name}\n{_address.GetAddress()}");
+        return $"{_name}\n{_address.GetAddress()}";
     }
 }
